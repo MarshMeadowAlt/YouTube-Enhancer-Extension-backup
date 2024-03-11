@@ -1,54 +1,32 @@
-<h1 align="center">YouTube-DeepDark</h1>
-<img src="./YT_Images/banner.png">
-</h1>
-<p align="center">Videos should only be watched in the dark. May the dark be kinder on thine eyes. (YouTube dark theme)</p>
+ 
+Enhancer for YouTube™
+Distribution of Enhancer for YouTube™ temporarily stopped!
+Once again, YouTube is slowly rolling out a new user interface that completely breaks Enhancer for YouTube™. As soon as I will see this new UI I will work on my extension to make it compatible and will upload it on the stores.
 
-# About
+Used by hundreds of thousands users, Enhancer for YouTube™ is the most trustworthy and featured extension you can get to improve your user experience on YouTube!
 
-These are dark themes for YouTube inspired by FT DeepDark.
+Playback speed control
+The playback speed can be easily controlled with the mouse wheel and the default playback speeds offered by YouTube (0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2) can be overriden for a finer control (e.g. 1.1, 1.15, 1.2, 1.3, etc...). A default playback speed can also be set and it will be automatically applied when a video starts playing. It is also possible to control the speed of ads!
 
-Credit for some of the the color palettes in use. ([@KDE](https://github.com/KDE), [@horst3180](https://github.com/horst3180), [@linuxmint](https://github.com/linuxmint), [Firefox](https://www.mozilla.org/en-US/firefox/new/), [YouTube](https://www.youtube.com/) and [Discord](https://discordapp.com/))
+Playback quality selection
+A preferred playback quality can be set and it will be automatically selected when a video is loaded.
 
-Code also taken from [youtube-custom-colors-video-progress-bar
-](https://userstyles.org/styles/95280/youtube-custom-colors-video-progress-bar) for the video theming.
+Volume level control and volume booster
+The volume level can be easily controlled with the mouse wheel and you can boost the volume level of videos.
 
-## Installing
+Video codecs and formats
+You can force the use of standard frame rates formats (24, 25, 30 FPS) instead of high frame rates formats (48, 50, 60 FPS), and also force the use of the MP4 format and the AVC codec (H.264) instead of the WebM format and the VP9 codec.
 
-[![alt tag](https://img.shields.io/badge/Install%20directly%20with-Stylus-%233daee9?style=for-the-badge)](https://github.com/RaitaroH/YouTube-DeepDark/raw/master/YouTubeDeepDarkMaterial.user.css)
+Autoplay
+You can prevent videos loaded in background tabs from automatically playing, and also completely stop videos to save bandwidth.
 
-#### Using a browser extension:
-* Stylus - get the addon for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/), [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) and [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/).
-* This is only available using Stylus (see the [documentation](https://github.com/openstyles/stylus/wiki/Usercss)).
-* Also see the documentation for information about customizing the theme. :tada:
+Mini player and pop-up player
+A mini player can be automatically launched when scrolling down to read comments, and you can also watch videos with a pop-up player.
 
->**NOTE: This CAN work with Stylish in Google Chrome, BUT I don't support Stylish.**
+Appearance
+You can hide comments, chat, related videos, shorts.
 
-### **You can also install all my themes at once from [here](https://gitlab.com/RaitaroH/Import-All-Deepdark).**
+Keyboard shortcuts, loop mode, video filters, cinema mode, larger player, custom themes, custom script, and more...
+See How to use Enhancer for YouTube™ to get the most out of it.
 
-# Material Version
-![alt tag](./YT_Images/Colors.gif)
-
-# Classic Version
-
-This version is defunct. You can still use this theme with the old YouTube.
-Please follow some instructions from elsewhere. In short, you need to change a
-cookie value.
-
-For screenshots, check out the images folder.
-
-## Contributors ✨
-
-Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
-
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore -->
-<table>
-  <tr>
-    <td align="center"><a href="http://mechalynx.github.io"><img src="https://avatars1.githubusercontent.com/u/8427257?v=4" width="100px;" alt="MechaLynx"/><br /><sub><b>MechaLynx</b></sub></a><br /><a href="https://github.com/RaitaroH/YouTube-DeepDark/issues?q=author%3AMechaLynx" title="Bug reports">🐛</a> <a href="https://github.com/RaitaroH/YouTube-DeepDark/commits?author=MechaLynx" title="Code">💻</a></td>
-    <td align="center"><a href="https://www.mrfdev.com"><img src="https://avatars2.githubusercontent.com/u/12028968?v=4" width="100px;" alt="Maxime RF"/><br /><sub><b>Maxime RF</b></sub></a><br /><a href="https://github.com/RaitaroH/YouTube-DeepDark/issues?q=author%3AMaximeRF" title="Bug reports">🐛</a> <a href="https://github.com/RaitaroH/YouTube-DeepDark/commits?author=MaximeRF" title="Code">💻</a></td>
-  </tr>
-</table>
-
-<!-- ALL-CONTRIBUTORS-LIST:END -->
-
-This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
+Enhancer for YouTube™ can be installed on Chrome, Edge, and Firefox, so if you want to give it a try, click the button that corresponds to your browser to install it from its official store. Never install it from other websites!
