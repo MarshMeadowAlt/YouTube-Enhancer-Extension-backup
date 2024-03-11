@@ -32,3 +32,20 @@ See How to use Enhancer for YouTube™ to get the most out of it.
 Enhancer for YouTube™ can be installed on Chrome, Edge, and Firefox, so if you want to give it a try, click the button that corresponds to your browser to install it from its official store. Never install it from other websites!
 
 https://www.mrfdev.com/enhancer-for-youtube
+
+About Download:
+
+YouTube Enhancer Extension
+by MRFDEV (Maxime)
+
+Publication date 2024-02-05
+Topics YouTube, YouTube Enhancer, Extension, Edge, Chrome, extension, block ads
+Language English
+Just a backup of the YouTube Enhancer extension before they had remove the Block Ads feature (to comply with Google's guidelines).
+Original Link: https://chromewebstore.google.com/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle
+Creator Link: https://www.mrfdev.com/
+
+Addeddate 2024-02-05 04:25:16
+Identifier ds-store_20240205
+Scanner Internet Archive HTML5 Uploader 1.7.0
+Year 2024
