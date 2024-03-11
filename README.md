@@ -30,3 +30,5 @@ Keyboard shortcuts, loop mode, video filters, cinema mode, larger player, custom
 See How to use Enhancer for YouTube™ to get the most out of it.
 
 Enhancer for YouTube™ can be installed on Chrome, Edge, and Firefox, so if you want to give it a try, click the button that corresponds to your browser to install it from its official store. Never install it from other websites!
+
+https://www.mrfdev.com/enhancer-for-youtube
