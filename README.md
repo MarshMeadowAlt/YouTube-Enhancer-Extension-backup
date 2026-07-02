@@ -1,53 +1,107 @@
- 
-Enhancer for YouTube™
-Distribution of Enhancer for YouTube™ temporarily stopped!
-Once again, YouTube is slowly rolling out a new user interface that completely breaks Enhancer for YouTube™. As soon as I will see this new UI I will work on my extension to make it compatible and will upload it on the stores.
+# Enhancer for YouTube™
 
-Used by hundreds of thousands users, Enhancer for YouTube™ is the most trustworthy and featured extension you can get to improve your user experience on YouTube!
+> ⚠️ Important Notice  
+Distribution of **Enhancer for YouTube™ is temporarily stopped**.
 
-Playback speed control
-The playback speed can be easily controlled with the mouse wheel and the default playback speeds offered by YouTube (0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2) can be overriden for a finer control (e.g. 1.1, 1.15, 1.2, 1.3, etc...). A default playback speed can also be set and it will be automatically applied when a video starts playing. It is also possible to control the speed of ads!
+YouTube is rolling out a new UI that currently breaks compatibility with the extension. Updates will resume once compatibility can be restored.
 
-Playback quality selection
-A preferred playback quality can be set and it will be automatically selected when a video is loaded.
+---
 
-Volume level control and volume booster
-The volume level can be easily controlled with the mouse wheel and you can boost the volume level of videos.
+## ⭐ What is Enhancer for YouTube™?
 
-Video codecs and formats
-You can force the use of standard frame rates formats (24, 25, 30 FPS) instead of high frame rates formats (48, 50, 60 FPS), and also force the use of the MP4 format and the AVC codec (H.264) instead of the WebM format and the VP9 codec.
+Enhancer for YouTube™ is a browser extension used to improve and customize the YouTube experience.
 
-Autoplay
-You can prevent videos loaded in background tabs from automatically playing, and also completely stop videos to save bandwidth.
+It is available for Chrome, Edge, and Firefox.
 
-Mini player and pop-up player
-A mini player can be automatically launched when scrolling down to read comments, and you can also watch videos with a pop-up player.
-
-Appearance
-You can hide comments, chat, related videos, shorts.
-
-Keyboard shortcuts, loop mode, video filters, cinema mode, larger player, custom themes, custom script, and more...
-See How to use Enhancer for YouTube™ to get the most out of it.
-
-Enhancer for YouTube™ can be installed on Chrome, Edge, and Firefox, so if you want to give it a try, click the button that corresponds to your browser to install it from its official store. Never install it from other websites!
-
+Official site:  
 https://www.mrfdev.com/enhancer-for-youtube
 
-About Download:
+---
 
-YouTube Enhancer Extension
-by MRFDEV (Maxime)
+## 🚀 Features
 
-Publication date 2024-02-05
-Topics YouTube, YouTube Enhancer, Extension, Edge, Chrome, extension, block ads
-Language English
-Just a backup of the YouTube Enhancer extension before they had remove the Block Ads feature (to comply with Google's guidelines).
-Original Link: https://chromewebstore.google.com/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle
-Creator Link: https://www.mrfdev.com/
+### 🎬 Playback Controls
+- Custom playback speeds (0.25x to custom values like 1.1, 1.15, etc.)
+- Mouse wheel speed control
+- Default playback speed on startup
+- Control speed of ads
 
-Addeddate 2024-02-05 04:25:16
-Identifier ds-store_20240205
-Scanner Internet Archive HTML5 Uploader 1.7.0
-Year 2024
+### 🎥 Video Quality
+- Auto-select preferred quality on load
+- Force specific playback quality
 
-Or Download Here: https://archive.org/details/ds-store_20240205
+### 🔊 Volume Controls
+- Mouse wheel volume adjustment
+- Volume booster for low audio videos
+
+### 🧩 Codecs & Formats
+- Force standard FPS (24 / 25 / 30)
+- Prefer MP4 over WebM
+- Prefer H.264 (AVC) over VP9
+
+### ⏯️ Playback Behavior
+- Block autoplay in background tabs
+- Stop automatic playback to save bandwidth
+
+### 🎞️ Mini Player
+- Auto mini player on scroll
+- Pop-up / picture-in-picture style viewing
+
+### 🎨 Appearance
+- Hide comments, chat, related videos, Shorts
+- Cinema mode
+- Larger player
+- Custom themes and scripts
+
+### ⌨️ Extras
+- Keyboard shortcuts
+- Loop mode
+- Video filters
+- Advanced customization
+
+---
+
+## 🌐 Installation
+
+Available on:
+- Chrome
+- Edge
+- Firefox
+
+Install only from official stores:  
+https://www.mrfdev.com/enhancer-for-youtube
+
+⚠️ Do NOT install from third-party websites.
+
+---
+
+## 📦 Archive Info
+
+- Creator: MRFDEV (Maxime)
+- Publication Date: 2024-02-05
+- Language: English
+- Identifier: ds-store_20240205
+- Year: 2024
+
+---
+
+## 📥 Backup Download
+
+https://archive.org/details/ds-store_20240205
+
+---
+
+## 🔗 Original Links
+
+Original extension:  
+https://chromewebstore.google.com/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle
+
+Creator site:  
+https://www.mrfdev.com/
+
+---
+
+## ⚠️ Disclaimer
+
+This repository is for archival and informational purposes only.  
+All rights belong to the original creator.
