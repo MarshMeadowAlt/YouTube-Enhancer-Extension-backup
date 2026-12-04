@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/YouTube-Enhancer-Extension](https://github.com/MarshMeadow/YouTube-Enhancer-Extension)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Enhancer for YouTube™
 
 > ⚠️ Important Notice  
